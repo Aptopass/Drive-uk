@@ -1,0 +1,19 @@
+[
+    {
+        "question": "What is the UK speed limit on a single carriageway road unless otherwise posted?",
+        "options": ["30 mph", "40 mph", "60 mph", "70 mph"],
+        "correctAnswer": 2,
+        "explanation": "The national speed limit for cars on a single carriageway in the UK is 60 mph."
+    },
+    {
+        "question": "What does a red circle with a blue background and no number mean?",
+        "options": [
+            "No stopping",
+            "No parking",
+            "No vehicles",
+            "Minimum speed limit"
+        ],
+        "correctAnswer": 0,
+        "explanation": "A red circle with a blue background indicates 'No stopping' in the UK."
+    }
+]
